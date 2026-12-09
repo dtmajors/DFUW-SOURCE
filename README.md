@@ -4,6 +4,13 @@ Recovered **Darkfall Unholy Wars** client files and decompiled Java, from the
 DFUWDeek archive snapshot. This is not an official source-code release, a complete
 server implementation, or a verified buildable game project.
 
+
+Keys to Deobfuscate 
+1    Scripts    2    tAanVcl4tw6yEu8EH3gbAY11Rm3KtvRQ3s0K5l78
+2    Shaders    1    kaUfXlUujjmg0JGamJtP11m8EZhKPg4nur0hQ3sW
+3    XML / quadtrees    3    Utood9dRzY2ugHYi9jl9ug2UNytIIxjk6Ptouaig
+4    Java classes    4    wEhdfGXzbPYhmdIWAz8MGGbo39jXPCS6kuQO1v3b
+
 ## Download Everything
 
 The complete ZIP contains all **182,900 available decoded archive assets**, the
